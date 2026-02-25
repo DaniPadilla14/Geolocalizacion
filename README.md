@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # APIGeolocalizacion
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.2.
@@ -57,3 +58,7 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+=======
+# Geolocalizacion
+Proyecto Angular de geolocalización con Google Maps
+>>>>>>> 384596e652248644087a2fd58baf26e0892a267f
